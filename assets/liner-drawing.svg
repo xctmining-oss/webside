@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 470" fill="none" stroke="#91948e" stroke-width=".8">
+  <defs>
+    <path id="cross" d="M-5 0H5 M0-5V5"/>
+    <path id="mark" d="M330 8v12"/>
+    <g id="quadrant">
+      <use href="#mark"/>
+      <use href="#mark" transform="rotate(15 330 235)"/>
+      <use href="#mark" transform="rotate(30 330 235)"/>
+      <use href="#mark" transform="rotate(45 330 235)"/>
+      <use href="#mark" transform="rotate(60 330 235)"/>
+      <use href="#mark" transform="rotate(75 330 235)"/>
+    </g>
+  </defs>
+  <g opacity=".68">
+    <circle cx="330" cy="235" r="221"/>
+    <circle cx="330" cy="235" r="202" stroke-dasharray="5 5"/>
+    <circle cx="330" cy="235" r="216" stroke-width="4" stroke-dasharray=".8 4.855"/>
+    <use href="#quadrant"/>
+    <use href="#quadrant" transform="rotate(90 330 235)"/>
+    <use href="#quadrant" transform="rotate(180 330 235)"/>
+    <use href="#quadrant" transform="rotate(270 330 235)"/>
+    <path stroke-dasharray="15 4 2 4" d="M330 0v470M0 235H660"/>
+    <path d="M82 152v222m496-222v222M82 235h496" stroke-dasharray="4 5"/>
+  </g>
+  <use href="#cross" x="82" y="235"/>
+  <use href="#cross" x="578" y="235"/>
+  <use href="#cross" x="330" y="14"/>
+  <use href="#cross" x="330" y="456"/>
+  <path d="M0 235h18m624 0h18M330 0v24m0 422v24" stroke="#62655f"/>
+</svg>

@@ -6,6 +6,75 @@ const partSearch = document.querySelector("#part-search");
 const finderResults = Array.from(document.querySelectorAll(".finder-result"));
 const inquiryLink = document.querySelector("#inquire-search");
 
+const menuButton = document.querySelector(".menu-toggle");
+if (menuButton) {
+  const nav = document.getElementById(menuButton.getAttribute("aria-controls"));
+  const menus = document.querySelectorAll(".nav-menu");
+  const isOpen = () => menuButton.getAttribute("aria-expanded") === "true";
+  function setNav(open) {
+    menuButton.setAttribute("aria-expanded", String(open));
+    nav.classList.toggle("is-open", open);
+    if (open) nav.querySelector("summary").focus({ preventScroll: true });
+    else menus.forEach(menu => menu.open = false);
+  }
+  menuButton.hidden = false;
+  menuButton.addEventListener("click", () => setNav(!isOpen()));
+  nav.addEventListener("focusout", event => {
+    if (isOpen() && event.relatedTarget && event.relatedTarget !== menuButton &&
+        !nav.contains(event.relatedTarget)) setNav(false);
+  });
+  document.addEventListener("click", event => {
+    for (const menu of menus) {
+      if (!menu.contains(event.target) || event.target.closest("a")) menu.open = false;
+    }
+    if (isOpen() && !menuButton.contains(event.target) &&
+        (!nav.contains(event.target) || event.target.closest("a"))) setNav(false);
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key !== "Escape") return;
+    const menu = document.querySelector(".nav-menu[open]");
+    if (menu) {
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    } else if (isOpen()) {
+      setNav(false);
+      menuButton.focus();
+    }
+  });
+  for (const menu of menus) {
+    menu.addEventListener("focusout", event => {
+      if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false;
+    });
+  }
+}
+
+const slideActions = document.querySelector(".slide-actions");
+if (slideActions) {
+  const exhibits = document.querySelectorAll(".exhibit");
+  let current = 0;
+  function changeSlide(step) {
+    exhibits[current].hidden = true;
+    current = (current + step + exhibits.length) % exhibits.length;
+    exhibits[current].hidden = false;
+  }
+  slideActions.hidden = false;
+  slideActions.querySelector(".back").addEventListener("click", () => changeSlide(-1));
+  slideActions.querySelector(".next").addEventListener("click", () => changeSlide(1));
+}
+
+const viewSwitch = document.querySelector(".view-switch");
+if (viewSwitch) {
+  const catalog = document.querySelector("#product-index");
+  const buttons = viewSwitch.querySelectorAll("button");
+  function chooseView(index) {
+    buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(index === i)));
+    catalog.classList.toggle("photo-view", index === 0);
+  }
+  buttons.forEach((button, i) => button.addEventListener("click", () => chooseView(i)));
+  viewSwitch.hidden = false;
+  chooseView(0);
+}
+
 function getRfqEndpoint() {
   if (!form) return "";
   const endpoint = (window.XCT_RFQ_ENDPOINT || form.dataset.rfqEndpoint || "").trim();
@@ -118,6 +187,33 @@ function normalizeSearch(value) {
 
 if (partSearch && inquiryLink && form) {
   partSearch.closest(".finder-tools").hidden = false;
+  const finder = document.getElementById("models");
+  const panel = document.getElementById("finder-panel");
+  const showResults = finder.querySelector(".find-button");
+  const closeResults = finder.querySelector(".close-results");
+  function showPanel(visible) {
+    panel.hidden = !visible;
+    showResults.setAttribute("aria-expanded", String(visible));
+  }
+  function openFinder() {
+    showPanel(true);
+    partSearch.focus({ preventScroll: true });
+    finder.scrollIntoView({ block: "start" });
+  }
+  function collapseFinder() {
+    showPanel(false);
+    partSearch.focus({ preventScroll: true });
+  }
+  closeResults.hidden = false;
+  showPanel(Boolean(partSearch.value.trim()) || location.hash === "#models");
+  document.querySelectorAll('a[href="#models"]').forEach(link => link.addEventListener("click", openFinder));
+  showResults.addEventListener("click", openFinder);
+  closeResults.addEventListener("click", collapseFinder);
+  partSearch.addEventListener("keydown", event => {
+    if (event.isComposing) return;
+    if (event.key === "Enter") openFinder();
+    if (event.key === "Escape" && !partSearch.value) collapseFinder();
+  });
   const status = document.querySelector("#finder-status");
   const groups = document.querySelectorAll(".finder-group");
   // Product synonyms are shared by model, series and product links in all languages.
@@ -150,7 +246,11 @@ if (partSearch && inquiryLink && form) {
     status.textContent = !query ? "" : count ? status.dataset.matches.replace("{n}", count) : status.dataset.empty;
     inquiryLink.hidden = !partSearch.value.trim();
   }
-  partSearch.addEventListener("input", filterParts);
+  partSearch.addEventListener("input", () => {
+    if (panel.hidden) finder.scrollIntoView({ block: "start" });
+    showPanel(true);
+    filterParts();
+  });
   filterParts();
 
   inquiryLink.addEventListener("click", () => {

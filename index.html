@@ -16,7 +16,6 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="preload" as="image" href="assets/optimized/crusher-parts-hero-e969120c.webp" imagesrcset="assets/optimized/crusher-parts-hero-640.webp 640w, assets/optimized/crusher-parts-hero-960.webp 960w, assets/optimized/crusher-parts-hero-e969120c.webp 1600w" imagesizes="100vw" type="image/webp" fetchpriority="high">
   <meta property="og:title" content="Aftermarket Crusher Wear &amp; Spare Parts | XCT Mining">
   <meta property="og:description" content="Find replacement parts for HP300, HP500, CH440 and C125 crushers. Request a quote for liners, bronze bushings or jaw plates by part number, drawing or photo.">
   <meta property="og:type" content="website">
@@ -28,7 +27,9 @@
   <meta name="twitter:title" content="Aftermarket Crusher Wear &amp; Spare Parts | XCT Mining">
   <meta name="twitter:description" content="Find replacement parts for HP300, HP500, CH440 and C125 crushers. Request a quote for liners, bronze bushings or jaw plates by part number, drawing or photo.">
   <meta name="twitter:image" content="https://www.xctmining.com/assets/optimized/xct-crusher-parts-og.jpg">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" as="image" href="assets/optimized/manganese-cone-liner.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="font" href="assets/fonts/oswald-latin-wght-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261216">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -140,58 +141,104 @@
 }
   </script>
 </head>
-<body id="top">
+<body id="top" class="home">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="XCT Mining home">
-      <span class="brand-mark">XCT</span>
-      <span>Mining Crusher Parts</span>
-    </a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#models">Find parts</a> <a href="#products">Products</a>
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span>XCT Mining</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <details class="nav-menu">
+        <summary>Products</summary>
+        <div class="nav-panel">
+          <a href="#products">All products</a>
+          <a href="en-cone-crusher-liners">Cone crusher liners</a>
+          <a href="en-bronze-bushings">Bronze bushings</a>
+          <a href="en-lock-nuts">Lock nuts &amp; torch rings</a>
+          <a href="en-counterweights">Counterweights</a>
+          <a href="en-hydraulic-safety-couplings">Hydraulic safety couplings</a>
+          <a href="en-jaw-vsi-parts">Jaw plates &amp; VSI parts</a>
+        </div>
+      </details>
+      <a href="#models">Crusher models</a>
       <a href="company-profile">Company</a>
-
       <a href="#quality">Quality</a>
-      <a href="#trust">Buyer Proof</a>
       <a href="#articles">Guides</a>
-      <a href="#quote">Request Quote</a>
     </nav>
-    <div class="language-switcher" aria-label="Language"><a href="/" lang="en" aria-current="page">EN</a><a href="zh" lang="zh-CN">ZH</a><a href="ru" lang="ru">RU</a><a href="es" lang="es">ES</a></div>
+    <details class="nav-menu languages">
+      <summary>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+        EN
+      </summary>
+      <div class="language-switcher" aria-label="Language"><a href="/" lang="en" aria-current="page">EN</a><a href="zh" lang="zh-CN">ZH</a><a href="ru" lang="ru">RU</a><a href="es" lang="es">ES</a></div>
+    </details>
+    <a class="button primary header-quote arrow" href="#quote">Request a quote</a>
+    <button type="button" class="menu-toggle" aria-controls="site-nav" aria-label="Menu" aria-expanded="false" hidden></button>
   </header>
 
   <main id="main">
     <section class="hero">
-      <img src="assets/optimized/crusher-parts-hero-e969120c.webp" srcset="assets/optimized/crusher-parts-hero-640.webp 640w, assets/optimized/crusher-parts-hero-960.webp 960w, assets/optimized/crusher-parts-hero-e969120c.webp 1600w" sizes="100vw" alt="Cone crusher liners, bushings, lock nuts and counterweights on a factory inspection floor" class="hero-image" width="1600" height="900" decoding="async" fetchpriority="high">
-      <div class="hero-overlay"></div>
       <div class="hero-content">
-        <p class="eyebrow">Aftermarket crusher parts manufacturer in Anhui, China</p>
-        <h1>Crusher wear parts and spares</h1>
-        <p class="hero-copy">XCT Mining supplies replacement parts for Metso and Sandvik crushers. Match liners, bronze bushings and jaw plates by model, part number or photo.</p>
+        <p class="eyebrow">Ma’anshan, China &nbsp; / &nbsp; Est. 2013</p>
+        <h1>Crusher wear<br> parts <em>&amp;</em> spares</h1>
+        <p class="hero-copy">XCT Mining makes aftermarket parts for Metso and Sandvik crushers. Send a model, part number or photo to confirm the fit.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#models">Find parts</a>
-          <a class="button secondary" href="#quote">Request a quote</a>
-          <a class="button secondary" href="#product-gallery">Product photos</a>
+          <a class="button dark arrow down" href="#products">Browse products</a>
+          <a class="text-link arrow" href="crusher-parts-by-reference-number">Find by part number</a>
+        </div>
+      </div>
+      <div class="showroom" role="group" aria-label="Featured parts">
+        <div aria-live="polite" aria-atomic="true">
+          <a class="exhibit" href="en-cone-crusher-liners">
+            <div class="drawing">
+              <img src="assets/optimized/manganese-cone-liner.webp" width="1706" height="1279" fetchpriority="high" alt="Cone crusher liners">
+              <span class="grade">Mn13 / Mn18 / Mn22</span>
+            </div>
+            <span class="exhibit-title arrow"><span class="plate-number">01 <span>/ 04</span></span>Cone crusher liners</span>
+          </a>
+          <a class="exhibit" href="en-bronze-bushings" hidden>
+            <div class="drawing">
+              <img src="assets/optimized/product-scope/bushings-720.webp" width="720" height="540" loading="lazy" alt="Bronze bushings">
+            </div>
+            <span class="exhibit-title arrow"><span class="plate-number">02 <span>/ 04</span></span>Bronze bushings</span>
+          </a>
+          <a class="exhibit" href="en-counterweights" hidden>
+            <div class="drawing">
+              <img src="assets/optimized/product-scope/counterweights-720.webp" width="720" height="540" loading="lazy" alt="Counterweights">
+            </div>
+            <span class="exhibit-title arrow"><span class="plate-number">03 <span>/ 04</span></span>Counterweights</span>
+          </a>
+          <a class="exhibit" href="en-coupling-showcase.html" hidden>
+            <div class="drawing">
+              <img src="assets/coupling/140b-assembly.webp" width="1500" height="1500" loading="lazy" alt="Safety coupling">
+            </div>
+            <span class="exhibit-title arrow"><span class="plate-number">04 <span>/ 04</span></span>Safety coupling</span>
+          </a>
+        </div>
+        <div class="slide-actions" hidden>
+          <button type="button" class="arrow back" aria-label="Previous part"></button>
+          <button type="button" class="arrow next" aria-label="Next part"></button>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Company facts">
-      <div><strong>2013</strong><span>Established</span></div>
-      <div><strong>ISO</strong><span>9001 / 14001 / 45001</span></div>
-      <div><strong>11,574 m²</strong><span>Plant area</span></div>
-      <div><strong>MOQ 1 pc</strong><span>Sample and urgent orders</span></div>
-    </section>
-
-    <section class="section part-finder" id="models" aria-labelledby="finder-title">
-      <h2 id="finder-title">Find parts by crusher model or part name</h2>
-      <div class="finder-tools" hidden>
-        <label for="part-search">Model, part name or reference number</label>
-        <input type="search" id="part-search" placeholder="HP300 bowl liner, CH440, jaw plate…" maxlength="160" aria-controls="part-results" aria-describedby="finder-help">
-        <p id="finder-status" role="status" data-matches="Matching pages · {n}" data-empty="No matching page. Send the reference or a photo for a fit check."></p>
-        <a class="button primary" id="inquire-search" href="#quote" hidden>Use this search in my quote</a>
+    <section class="part-finder" id="models" aria-labelledby="finder-title">
+      <div class="finder-bar">
+        <h2 id="finder-title">Part finder</h2>
+        <div class="finder-tools" role="search" hidden>
+          <input type="search" id="part-search" aria-label="Search by model, part name or number" placeholder="Model, part name or number" maxlength="160" aria-controls="part-results" aria-describedby="finder-help">
+          <button type="button" aria-label="Show matching parts and models" aria-controls="finder-panel" aria-expanded="false" class="find-button">
+            <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          </button>
+        </div>
+        <div class="model-shortcuts"><span>Popular models</span><a href="hp300-cone-crusher-parts">HP300</a><a href="hp500-cone-crusher-parts">HP500</a><a href="ch440-cone-crusher-parts">CH440</a><a href="c125-jaw-crusher-parts">C125</a></div>
       </div>
-      <p id="finder-help">Have a part number? Send it with the machine model for confirmation. Search results show product families, not verified part numbers. <a href="crusher-parts-by-reference-number">How to identify a part from a number or photo</a></p>
-      <div id="part-results">
+      <div id="finder-panel" class="section">
+        <div class="finder-summary">
+          <p id="finder-status" role="status" data-matches="Matching pages · {n}" data-empty="No matching page. Send the reference or a photo for a fit check."></p>
+          <a class="button primary" id="inquire-search" href="#quote" hidden>Use this search in my quote</a>
+          <button class="close-results" type="button" hidden>Close results</button>
+        </div>
+        <p id="finder-help">Have a part number? Send it with the machine model for confirmation. Search results show product families, not verified part numbers. <a href="crusher-parts-by-reference-number">How to identify a part from a number or photo</a></p>
+        <div id="part-results">
         <div class="finder-group"><h3>Crusher models</h3>
           <div class="finder-results"><a class="finder-result" href="hp300-cone-crusher-parts" data-families="liners bushings hardware Metso Nordberg"><strong>HP300</strong><span>Mantle, bowl liner and bronze bushings</span></a>
             <a class="finder-result" href="hp500-cone-crusher-parts" data-families="liners bushings hardware Metso Nordberg"><strong>HP500</strong><span>Liners, lock nuts and bronze bushings</span></a>
@@ -213,159 +260,115 @@
             <a class="finder-result" href="sandvik-cs-series-crusher-parts" data-families="series liners bushings"><strong>Sandvik CS</strong><span>CS420 · CS440 · CS660</span></a></div>
         </div>
       </div>
-      <p class="disclaimer">XCT Mining is an independent aftermarket supplier. Brand names identify compatibility only. All trademarks belong to their respective owners.</p>
-    </section>
-
-    <section id="product-gallery" class="section product-showcase">
-      <div class="section-heading">
-        <p class="eyebrow">Product photo gallery</p>
-        <h2>Crusher wear parts and spare parts</h2>
-        <p>Browse the main product families XCT Mining can quote from machine model, part number, drawing, sample or used-part photos.</p>
-      </div>
-      <div class="showcase-grid">
-        <a class="showcase-card" href="en-cone-crusher-liners">
-          <img src="assets/optimized/product-scope/cone-liners-720.webp" srcset="assets/optimized/product-scope/cone-liners-360.webp 360w, assets/optimized/product-scope/cone-liners-720.webp 720w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 920px) 50vw, 20vw" alt="Cone crusher mantle, bowl liner and concave replacement parts on white background" width="720" height="540" loading="lazy" decoding="async">
-          <span class="product-code">Wear Parts</span>
-          <h3>Cone crusher liners</h3>
-          <p>Mantle, bowl liner and concave parts for HP, GP, CH and CS style cone crushers.</p>
-        </a>
-        <a class="showcase-card" href="en-bronze-bushings">
-          <img src="assets/optimized/product-scope/bushings-720.webp" srcset="assets/optimized/product-scope/bushings-360.webp 360w, assets/optimized/product-scope/bushings-720.webp 720w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 920px) 50vw, 20vw" alt="Crusher bronze bushings and sleeves on white background" width="720" height="540" loading="lazy" decoding="async">
-          <span class="product-code">Bronze / Copper</span>
-          <h3>Bronze bushings</h3>
-          <p>Eccentric bushings, socket liners, frame bushings and countershaft bushings.</p>
-        </a>
-        <a class="showcase-card" href="en-counterweights">
-          <img src="assets/optimized/product-scope/counterweights-720.webp" srcset="assets/optimized/product-scope/counterweights-360.webp 360w, assets/optimized/product-scope/counterweights-720.webp 720w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 920px) 50vw, 20vw" alt="Cone crusher eccentric counterweight replacement parts on white background" width="720" height="540" loading="lazy" decoding="async">
-          <span class="product-code">Cast Steel</span>
-          <h3>Counterweights</h3>
-          <p>Cast steel eccentric counterweights and balancing-related cone crusher spares.</p>
-        </a>
-        <a class="showcase-card" href="en-hydraulic-safety-couplings">
-          <img src="assets/optimized/product-scope/safety-couplings-720.webp" srcset="assets/optimized/product-scope/safety-couplings-360.webp 360w, assets/optimized/product-scope/safety-couplings-720.webp 720w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 920px) 50vw, 20vw" alt="Crusher hydraulic safety coupling replacement assembly on white background" width="720" height="540" loading="lazy" decoding="async">
-          <span class="product-code">Hydraulic</span>
-          <h3>Safety couplings</h3>
-          <p>Hydraulic protection assemblies for crusher release, reset and sealing applications.</p>
-        </a>
-        <a class="showcase-card" href="en-jaw-vsi-parts">
-          <img src="assets/optimized/product-scope/jaw-plates-720.webp" srcset="assets/optimized/product-scope/jaw-plates-360.webp 360w, assets/optimized/product-scope/jaw-plates-720.webp 720w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 920px) 50vw, 20vw" alt="Jaw crusher plates and VSI rotor part replacement products on white background" width="720" height="540" loading="lazy" decoding="async">
-          <span class="product-code">Jaw / VSI</span>
-          <h3>Jaw and VSI parts</h3>
-          <p>Jaw plates, cheek plates, VSI rotor tips, distributor plates and grizzly bars.</p>
-        </a>
       </div>
     </section>
 
-    <section id="products" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">Product range</p>
-        <h2>Crusher parts available for quotation</h2>
+    <section id="products" class="section catalog">
+      <div class="catalog-heading" id="product-gallery">
+        <h2>Product range</h2>
+        <div class="view-switch" hidden>
+          <button type="button" aria-controls="product-index" aria-pressed="true">
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z"/></svg>Photos
+          </button>
+          <button type="button" aria-controls="product-index" aria-pressed="false">
+            <svg viewBox="0 0 16 16" width="16" height="16" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3h14M1 8h14M1 13h14"/></svg>Specifications
+          </button>
+        </div>
       </div>
-      <div class="product-grid">
-        <a class="product-card product-card-link" href="en-cone-crusher-liners">
-          <span class="product-code">Wear Parts</span>
-          <h3>Cone crusher liners</h3>
-          <p>Mantles, bowl liners and concaves for secondary, tertiary and fine crushing. Available in manganese steel grades such as Mn13, Mn18 and Mn22 depending on feed abrasiveness and impact conditions.</p>
+      <div id="product-index" class="product-grid">
+        <article class="catalog-item">
+          <a href="en-cone-crusher-liners">
+            <img src="assets/optimized/shop-cone-liner.webp" alt="Cone crusher liners" width="820" height="615" loading="lazy" decoding="async">
+            <h3 class="arrow">Cone crusher liners</h3>
+          </a>
+          <div class="specifications"><p>Mantles, bowl liners and concaves for secondary, tertiary and fine crushing. Available in manganese steel grades such as Mn13, Mn18 and Mn22 depending on feed abrasiveness and impact conditions.</p>
           <ul>
             <li>HP, GP, CH and CS style cone crusher applications</li>
             <li>Standard, medium, fine and custom chamber profiles</li>
             <li>Drawing or sample based reverse engineering</li>
-          </ul>
-        </a>
-        <a class="product-card product-card-link" href="en-hydraulic-safety-couplings">
-          <span class="product-code">Hydraulic</span>
-          <h3>Hydraulic safety couplings</h3>
-          <p>Hydraulic safety couplings and related safety assemblies for crusher protection systems where reliable release, reset and sealing performance matter.</p>
-          <ul>
-            <li>Model and pressure data required for quote</li>
-            <li>Functional inspection before shipment</li>
-            <li>Replacement part support for maintenance teams</li>
-          </ul>
-        </a>
-        <a class="product-card product-card-link" href="en-bronze-bushings">
-          <span class="product-code">Bronze / Copper</span>
-          <h3>Bushings and sleeves</h3>
-          <p>Bronze bushings, eccentric bushings, socket liners, frame bushings and copper wear components manufactured for stable fit and reliable lubrication performance.</p>
+          </ul></div>
+        </article>
+        <article class="catalog-item">
+          <a href="en-bronze-bushings">
+            <img src="assets/optimized/shop-bronze-bushings.webp" alt="Bronze bushings" width="820" height="1093" loading="lazy" decoding="async">
+            <h3 class="arrow">Bronze bushings</h3>
+          </a>
+          <div class="specifications"><p>Bronze bushings, eccentric bushings, socket liners, frame bushings and copper wear components manufactured for stable fit and reliable lubrication performance.</p>
           <ul>
             <li>Inner and outer eccentric bushings</li>
             <li>Countershaft and frame bushings</li>
             <li>Material and tolerance confirmation before production</li>
-          </ul>
-        </a>
-        <a class="product-card product-card-link" href="en-lock-nuts">
-          <span class="product-code">Mechanical Spares</span>
-          <h3>Lock nuts and torch rings</h3>
-          <p>Locking nuts, mantle nuts, torch rings, feed cones and retaining hardware for scheduled crusher liner changeouts and emergency maintenance inventory.</p>
+          </ul></div>
+        </article>
+        <article class="catalog-item">
+          <a href="en-lock-nuts">
+            <img src="assets/optimized/shop-lock-nut.webp" alt="Lock nuts &amp; torch rings" width="820" height="615" loading="lazy" decoding="async">
+            <h3 class="arrow">Lock nuts &amp; torch rings</h3>
+          </a>
+          <div class="specifications"><p>Locking nuts, mantle nuts, torch rings, feed cones and retaining hardware for scheduled crusher liner changeouts and emergency maintenance inventory.</p>
           <ul>
             <li>OEM reference number matching</li>
             <li>Machined threads and protected packing</li>
             <li>Small batch and mixed-container supply</li>
-          </ul>
-        </a>
-        <a class="product-card product-card-link" href="en-counterweights">
-          <span class="product-code">Cast Steel</span>
-          <h3>Counterweights</h3>
-          <p>Cast steel eccentric counterweights and related cone crusher components for GP and HP style machines, with spray-paint surface treatment and export packing.</p>
+          </ul></div>
+        </article>
+        <article class="catalog-item">
+          <a href="en-counterweights">
+            <img src="assets/optimized/shop-counterweight.webp" alt="Counterweights" width="820" height="1093" loading="lazy" decoding="async">
+            <h3 class="arrow">Counterweights</h3>
+          </a>
+          <div class="specifications"><p>Cast steel eccentric counterweights and related cone crusher components for GP and HP style machines, with spray-paint surface treatment and export packing.</p>
           <ul>
             <li>GP100, GP200, GP300 style applications</li>
             <li>Balancing and visual inspection workflow</li>
             <li>Standard or custom specification support</li>
-          </ul>
-        </a>
-        <a class="product-card product-card-link" href="en-jaw-vsi-parts">
-          <span class="product-code">Jaw / VSI</span>
-          <h3>Jaw plates and VSI rotor parts</h3>
-          <p>Jaw crusher plates, cheek plates, VSI rotor tips, Barmac style rotor parts and grizzly bars for crushing and screening plants.</p>
+          </ul></div>
+        </article>
+        <article class="catalog-item">
+          <a href="en-hydraulic-safety-couplings">
+            <img src="assets/optimized/shop-couplings.webp" alt="Hydraulic safety couplings" width="820" height="615" loading="lazy" decoding="async">
+            <h3 class="arrow">Hydraulic safety couplings</h3>
+          </a>
+          <a class="demo-link arrow" href="en-coupling-showcase.html">View in 3D</a>
+          <div class="specifications"><p>Hydraulic safety couplings and related safety assemblies for crusher protection systems where reliable release, reset and sealing performance matter.</p>
+          <ul>
+            <li>Model and pressure data required for quote</li>
+            <li>Functional inspection before shipment</li>
+            <li>Replacement part support for maintenance teams</li>
+          </ul></div>
+        </article>
+        <article class="catalog-item">
+          <a href="en-jaw-vsi-parts">
+            <img src="assets/optimized/shop-screen-plates.webp" alt="Manganese wear plates" width="820" height="615" loading="lazy" decoding="async">
+            <h3 class="arrow">Jaw plates &amp; VSI parts</h3>
+          </a>
+          <div class="specifications"><p>Jaw crusher plates, cheek plates, VSI rotor tips, Barmac style rotor parts and grizzly bars for crushing and screening plants.</p>
           <ul>
             <li>Jaw plates and crusher wear liners</li>
             <li>Rotor tip sets and distributor plates</li>
             <li>Custom heat treatment and machining options</li>
-          </ul>
-        </a>
+          </ul></div>
+        </article>
       </div>
+      <p class="disclaimer">XCT Mining is an independent aftermarket supplier. Brand names identify compatibility only. All trademarks belong to their respective owners.</p>
     </section>
 
-    <section class="section articles">
-      <div class="section-heading"><p class="eyebrow">Parts and service</p><h2>What do you need to replace?</h2><p>Check a worn part, compare liner options or review the inspection documents available for your order.</p></div>
-      <div class="article-grid">
-        <a class="article-card" href="hp300-cone-crusher-parts">
-          <span class="product-code">HP300 RFQ</span>
-          <h3>HP300 bowl liner, mantle and bronze bushing parts</h3>
-          <p>For HP300 style cone crusher buyers searching by mantle, bowl liner, concave, torch ring, lock nut or eccentric bushing.</p>
-        </a>
-        <a class="article-card" href="ch440-cone-crusher-parts">
-          <span class="product-code">CH440 RFQ</span>
-          <h3>CH440 mantle, concave and eccentric bushing parts</h3>
-          <p>For CH440 compatible replacement parts with RFQ notes for liners, bronze bushings, counterweights and retaining hardware.</p>
-        </a>
-        <a class="article-card" href="crusher-parts-by-reference-number">
-          <span class="product-code">Part number RFQ</span>
-          <h3>Quote crusher parts by reference number or used-part photo</h3>
-          <p>Use this path when the buyer has an OEM reference, casting mark, drawing, nameplate or damaged part photo.</p>
-        </a>
-        <a class="article-card" href="quality-inspection">
-          <span class="product-code">Supplier check</span>
-          <h3>Crusher parts inspection, packing and supplier documents</h3>
-          <p>Review material checks, dimensions, packing photos, export documents and inspection points before placing a trial order.</p>
-        </a>
-        <a class="article-card" href="guide-hp300-liner-rfq">
-          <span class="product-code">Liner checklist</span>
-          <h3>HP300 liner RFQ checklist for chamber, material and photos</h3>
-          <p>Prepare the chamber type, manganese grade, wear pattern, feed size, CSS and destination before requesting a liner quote.</p>
-        </a>
-        <a class="article-card" href="cone-crusher-eccentric-bushing-lubrication-checks">
-          <span class="product-code">Bushing symptom</span>
-          <h3>Eccentric bushing wear, oil temperature and copper debris RFQ</h3>
-          <p>For maintenance teams quoting eccentric bushings after high oil temperature, low pressure, filter debris or bronze wear marks.</p>
-        </a>
-      </div>
+    <section class="trust-strip" aria-label="Company facts">
+      <div><strong>2013</strong><span>Established</span></div>
+      <div><strong>ISO</strong><span>9001 / 14001 / 45001</span></div>
+      <div><strong>11,574 m²</strong><span>Plant area</span></div>
+      <div><strong>MOQ 1 pc</strong><span>Sample and urgent orders</span></div>
     </section>
 
     <section id="quality" class="section quality">
       <div class="section-heading">
-        <p class="eyebrow">Manufacturing and inspection</p>
-        <h2>Factory capability buyers can verify</h2>
-        <p><a class="button secondary" href="quality-inspection">View quality inspection page</a></p>
+        <p class="eyebrow">Manufacturing &amp; inspection</p>
+        <h2>From drawing to dispatch</h2>
+        <img src="assets/optimized/factory-aerial-750.webp" loading="lazy" width="750" height="459" alt="XCT Mining plant in Ma’anshan">
+        <div class="quality-links">
+          <a class="text-link arrow" href="quality-inspection">Inspection process</a>
+          <a class="text-link arrow down" href="#trust">Order documents</a>
+        </div>
       </div>
       <div class="process-grid">
         <div><strong>01</strong><h3>Confirm RFQ data</h3><p>Check model, part number, dimensions, material grade and working conditions before quoting.</p></div>
@@ -376,11 +379,7 @@
     </section>
 
     <section id="trust" class="section buyer-proof">
-      <div class="section-heading">
-        <p class="eyebrow">Procurement proof</p>
-        <h2>Evidence buyers can check before placing an order</h2>
-        <p>Industrial spare parts buyers need more than a catalog. XCT organizes the documents, inspection steps and shipment details that reduce risk before production starts.</p>
-      </div>
+      <div class="section-heading"><p class="eyebrow">Before you order</p><h2>Inspection &amp; export documents</h2></div>
       <div class="proof-grid">
         <article>
           <span class="product-code">Certificates</span>
@@ -430,10 +429,7 @@
     </section>
 
     <section id="articles" class="section articles">
-      <div class="section-heading">
-        <p class="eyebrow">Model pages and engineering guides</p>
-        <h2>Useful pages for crusher part selection and RFQ preparation</h2>
-      </div>
+      <div class="section-heading"><p class="eyebrow">Parts and maintenance</p><h2>Engineering guides</h2></div>
       <div class="article-grid">
         <a class="article-card" href="cone-crusher-bronze-bushing-rfq-guide">
           <span class="product-code">Weekly guide | Aug 6, 2026</span>
@@ -549,6 +545,41 @@
           <p>Lubrication, fit, contamination and operating conditions to check before replacing bronze bushings.</p>
         </a></div>
       </details>
+      <details class="more-guides">
+        <summary>What do you need to replace?</summary>
+        <div class="article-grid">
+        <a class="article-card" href="hp300-cone-crusher-parts">
+          <span class="product-code">HP300 RFQ</span>
+          <h3>HP300 bowl liner, mantle and bronze bushing parts</h3>
+          <p>For HP300 style cone crusher buyers searching by mantle, bowl liner, concave, torch ring, lock nut or eccentric bushing.</p>
+        </a>
+        <a class="article-card" href="ch440-cone-crusher-parts">
+          <span class="product-code">CH440 RFQ</span>
+          <h3>CH440 mantle, concave and eccentric bushing parts</h3>
+          <p>For CH440 compatible replacement parts with RFQ notes for liners, bronze bushings, counterweights and retaining hardware.</p>
+        </a>
+        <a class="article-card" href="crusher-parts-by-reference-number">
+          <span class="product-code">Part number RFQ</span>
+          <h3>Quote crusher parts by reference number or used-part photo</h3>
+          <p>Use this path when the buyer has an OEM reference, casting mark, drawing, nameplate or damaged part photo.</p>
+        </a>
+        <a class="article-card" href="quality-inspection">
+          <span class="product-code">Supplier check</span>
+          <h3>Crusher parts inspection, packing and supplier documents</h3>
+          <p>Review material checks, dimensions, packing photos, export documents and inspection points before placing a trial order.</p>
+        </a>
+        <a class="article-card" href="guide-hp300-liner-rfq">
+          <span class="product-code">Liner checklist</span>
+          <h3>HP300 liner RFQ checklist for chamber, material and photos</h3>
+          <p>Prepare the chamber type, manganese grade, wear pattern, feed size, CSS and destination before requesting a liner quote.</p>
+        </a>
+        <a class="article-card" href="cone-crusher-eccentric-bushing-lubrication-checks">
+          <span class="product-code">Bushing symptom</span>
+          <h3>Eccentric bushing wear, oil temperature and copper debris RFQ</h3>
+          <p>For maintenance teams quoting eccentric bushings after high oil temperature, low pressure, filter debris or bronze wear marks.</p>
+        </a>
+      </div>
+      </details>
     </section>
 
     <section class="section faq" id="faq">
@@ -618,6 +649,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261216"></script>
 </body>
 </html>
