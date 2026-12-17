@@ -182,7 +182,8 @@ if (copyButton) {
 
 function normalizeSearch(value) {
   return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-    .replace(/[-_/]+/g, " ").replace(/\b(hp|gp|ch|cs|c|mn)\s+(?=\d)/g, "$1").trim();
+    .replace(/[-_/]+/g, " ").replace(/\bh\s+(?=4800\b)/g, "h")
+    .replace(/\b(hp|gp|ch|cs|c|mn)\s+(?=\d)/g, "$1").trim();
 }
 
 if (partSearch && inquiryLink && form) {
@@ -255,7 +256,7 @@ if (partSearch && inquiryLink && form) {
 
   inquiryLink.addEventListener("click", () => {
     const query = partSearch.value.trim();
-    const match = query.match(/\b((?:HP|CH|CS|GP|C)[ -]?\d{3})\b/i);
+    const match = query.match(/\b(?:(?:HP|CH|CS|GP|C)[ -]?\d{3}|H[ -]?4800)\b/i);
     const modelField = form.elements.namedItem("Crusher model");
     const partField = form.elements.namedItem("Part required");
     const message = form.elements.namedItem("Message");
