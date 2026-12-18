@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圆锥破碎机衬板磨损后，如何读懂成品粒度曲线 | XCT Mining</title>
+<meta name="description" content="用 P80、筛孔通过率和运行记录，区分衬板磨损、CSS、给料与筛分造成的产品粒度漂移。">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://www.xctmining.com/zh-cone-crusher-liner-wear-product-psd-curve-guide">
+<link rel="alternate" hreflang="en" href="https://www.xctmining.com/cone-crusher-liner-wear-product-psd-curve-guide">
+<link rel="alternate" hreflang="ru" href="https://www.xctmining.com/ru-cone-crusher-liner-wear-product-psd-curve-guide">
+<link rel="alternate" hreflang="es" href="https://www.xctmining.com/es-cone-crusher-liner-wear-product-psd-curve-guide">
+<link rel="alternate" hreflang="x-default" href="https://www.xctmining.com/cone-crusher-liner-wear-product-psd-curve-guide">
+<meta property="og:title" content="圆锥破碎机衬板磨损后，如何读懂成品粒度曲线">
+<meta property="og:description" content="用 P80、筛孔通过率和运行记录，区分衬板磨损、CSS、给料与筛分造成的产品粒度漂移。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.xctmining.com/zh-cone-crusher-liner-wear-product-psd-curve-guide">
+<meta property="og:image" content="https://www.xctmining.com/assets/optimized/xct-crusher-parts-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+<style>
+.guide-body,.guide-article{overflow-wrap:anywhere}
+.guide-body p,.scroll,details{margin-block:1em}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:clamp(13px,1.5vw,16px)}
+th,td{padding:clamp(5px,1vw,12px);border:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--ink);color:white}
+summary{cursor:pointer;font-weight:bold}
+.languages{display:flex;gap:1em;margin-bottom:2em}
+.languages a[aria-current]{border-bottom:3px solid var(--orange)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "圆锥破碎机衬板磨损后，如何读懂成品粒度曲线",
+  "description": "用 P80、筛孔通过率和运行记录，区分衬板磨损、CSS、给料与筛分造成的产品粒度漂移。",
+  "image": "https://www.xctmining.com/assets/optimized/xct-crusher-parts-og.jpg",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Organization",
+    "name": "XCT Mining",
+    "url": "https://www.xctmining.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "XCT Mining",
+    "url": "https://www.xctmining.com/"
+  },
+  "mainEntityOfPage": "https://www.xctmining.com/zh-cone-crusher-liner-wear-product-psd-curve-guide",
+  "citation": [
+    "https://doi.org/10.3390/app6120404",
+    "https://www.metso.com/insights/blog/mining-and-metals/evolution-of-cone-crusher-liner-capacity/",
+    "https://www.metso.com/globalassets/saleshub/documents---episerver/application-guide-hp-series-2602-en-lowres.pdf",
+    "https://www.metso.com/insights/blog/aggregates/selecting-cone-crusher-chamber/?r=3",
+    "https://www.rockprocessing.sandvik/en/the-knowledge-hub/crushing-chambers/the-importance-of-the-right-mantle-and-concave/"
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="/zh"><span class="brand-mark">XCT</span><span>Mining Crusher Parts</span></a>
+<nav class="nav"><a href="/zh#articles">工程指南</a><a href="/zh#quote">询价</a></nav>
+</header>
+<main>
+<section class="section guide-article">
+<nav class="languages"><a href="/cone-crusher-liner-wear-product-psd-curve-guide">English</a> <a href="/zh-cone-crusher-liner-wear-product-psd-curve-guide" aria-current="page">中文</a> <a href="/ru-cone-crusher-liner-wear-product-psd-curve-guide">Русский</a> <a href="/es-cone-crusher-liner-wear-product-psd-curve-guide">Español</a></nav>
+<p class="eyebrow">工程指南 | <time datetime="2026-12-18">2026-12-18</time></p>
+<h1>圆锥破碎机衬板磨损后，如何读懂成品粒度曲线</h1>
+<p class="hero-copy">同一个 13 mm 筛孔，通过率从 82% 降到 72%。要不要换衬板？先确认样品取自哪里，再把粒度分布（PSD）与闭边排料口（CSS）、进料和腔型记录放在一起看。</p>
+</section>
+<section class="section guide-body">
+<article><h2>为什么 CSS 没变，产品却变粗了？</h2>
+<p>动锥衬板与定锥衬板之间的岩块受挤压破碎。磨损沿整个工作面分布，会改变各段的压缩比。补偿排料口可以恢复一个间隙，却无法恢复整条衬板轮廓。Ma 等人的试验发现，计入磨损后，模型更接近实测粒度分布。岩性和给料级配同样会影响结果。<a href="https://doi.org/10.3390/app6120404">[1]</a></p>
+<p>在 Metso 的案例中，新旧腔型的 CSS 都是 40 mm，磨损后的有效腔容仍较小。放宽排料口可能挽回部分产量，也可能使产品变粗。40 mm 仅为案例条件。<a href="https://www.metso.com/insights/blog/mining-and-metals/evolution-of-cone-crusher-liner-capacity/">[2]</a></p>
+</article>
+<article><h2>先把两组样品放在同一基础上</h2>
+<p>单机排料取自筛前，最终产品取自筛后，两者应分别建档。闭路还要记录筛上返料。研究模型假定理想筛分，现场要单独核查筛网。<a href="https://doi.org/10.3390/app6120404">[1]</a></p>
+<div class="scroll"><table><thead><tr><th>对比项</th><th>应保留的记录</th></tr>
+</thead><tbody><tr><td>取样与筛析</td><td>同一取样点、时长、缩分方法、筛孔和筛析时间</td></tr>
+<tr><td>运行工况</td><td>实测 CSS、调整补偿量、转速、吨时量和功率</td></tr>
+<tr><td>进料</td><td>矿种、最大粒径、细料比例、水分、含泥及周向布料</td></tr>
+<tr><td>设备状态</td><td>累计处理吨数、磨损照片或扫描、筛孔堵塞或破损</td></tr>
+</tbody></table></div>
+</article>
+<article><h2>看懂曲线的三个读数</h2>
+<p>横轴粒径从小到大，纵轴为累计质量通过率。固定筛孔看通过率，数值下降说明该筛孔以上的粗料占比上升。再从纵轴 80% 处水平找到曲线，向下读出 P80。最后看其他筛孔，若曲线交叉，单个 P80 无法概括各粒级的变化。</p>
+<div class="scroll"><table><thead><tr><th>曲线与运行信号</th><th>建议先查</th></tr>
+</thead><tbody><tr><td>整体右移，P80 增大</td><td>复核实际 CSS 和给料上限，再查衬板轮廓</td></tr>
+<tr><td>整体左移，细料增加</td><td>核对 CSS 是否收紧、转速及返料变化</td></tr>
+<tr><td>两端占比增加或局部异常</td><td>检查给料波动、筛网、旁路与返料</td></tr>
+<tr><td>产品变粗且产量下降</td><td>对照料位、功率和相同 CSS 下的有效腔容</td></tr>
+<tr><td>粒度不稳，功率升高或调整环跳动</td><td>按机型手册处理异常，核查积料、间隙及局部凹磨</td></tr>
+</tbody></table></div>
+<p>上述顺序供现场排查。HP 系列指南指出，转速、排料口和异常磨损均会影响运行。检查和测量应遵循机型手册与现场能源隔离程序。<a href="https://www.metso.com/globalassets/saleshub/documents---episerver/application-guide-hp-series-2602-en-lowres.pdf">[3]</a></p>
+</article>
+<article><h2>四周示例：13 mm 以上的料多了多少？</h2>
+<p>假设同一台二段圆锥破碎机在稳定工况下每周取样。以下为演算数据，不能用作换件限值。</p>
+<div class="scroll"><table><thead><tr><th>周次</th><th>累计吨数（t）</th><th>13 mm 通过率</th><th>P80（mm）</th></tr>
+</thead><tbody><tr><td>1</td><td>5 000</td><td>82%</td><td>11.5</td></tr>
+<tr><td>2</td><td>15 000</td><td>81%</td><td>12.1</td></tr>
+<tr><td>3</td><td>25 000</td><td>74%</td><td>14.0</td></tr>
+<tr><td>4</td><td>35 000</td><td>72%</td><td>14.6</td></tr>
+</tbody></table></div>
+<p>13 mm 筛上占比从 100% − 82% = 18% 增至 100% − 72% = 28%。每 100 t 排料中，筛上部分多了 10 t。实际返料量还取决于筛分和流程。第三周就应复核工况并对照磨损照片。</p>
+</article>
+<article><h2>什么时候评审衬板？</h2>
+<p>给料过大可能降低产量，给料相对腔型过小易使磨损集中在下部。核对给料级配、偏心行程和 CSS 的匹配关系。<a href="https://www.metso.com/insights/blog/aggregates/selecting-cone-crusher-chamber/?r=3">[4]</a><a href="https://www.rockprocessing.sandvik/en/the-knowledge-hub/crushing-chambers/the-importance-of-the-right-mantle-and-concave/">[5]</a></p>
+<p>建议每班记录吨数、功率、CSS、给料率和关键筛孔通过率。每周补全 PSD、P80 和返料比例。调整时记录补偿量、转速、料位与布料。换件时保存新旧件重量、剩余厚度和相同角度的照片。</p>
+<p>若可比工况下偏差持续，并伴随产量下降、补偿增多、局部凹磨或两侧衬板磨损不对称，应评审腔型、紧固件和换件窗口。</p>
+</article>
+<article><h2>常见问题</h2>
+<details><summary>曲线右移就要换衬板吗？</summary><p>先排除取样、筛分、给料和设定变化，再核对磨损轮廓。</p></details>
+<details><summary>P80 增大多少需要换件？</summary><p>没有通用阈值。结合产品规格、设备磨损限值和合格产品每吨成本判断。</p></details>
+<details><summary>能否一直调小 CSS？</summary><p>收紧间隙无法恢复腔型，过小可能导致调整环跳动。遵守机型允许范围。<a href="https://www.metso.com/globalassets/saleshub/documents---episerver/application-guide-hp-series-2602-en-lowres.pdf">[3]</a></p></details>
+<details><summary>询价需要哪些资料？</summary><p>请提供机型、腔型、旧件号、照片或图纸、累计吨数、目标 PSD、CSS、矿性、最大给料粒径、材质、数量、目的港和交期。</p></details>
+<p><a class="button primary" href="/zh#quote">询价</a></p>
+</article>
+<article><h2>参考文献</h2>
+<ol>
+<li><a href="https://doi.org/10.3390/app6120404">Yanjun Ma, Xiumin Fan &amp; Qichang He (2016). Prediction of Cone Crusher Performance Considering Liner Wear. Applied Sciences 6(12), 404, §§4–5. DOI 10.3390/app6120404</a></li>
+<li><a href="https://www.metso.com/insights/blog/mining-and-metals/evolution-of-cone-crusher-liner-capacity/">Metso (2020, rev. 2022). Evolution of the volumetric capacity of cone crusher liners</a></li>
+<li><a href="https://www.metso.com/globalassets/saleshub/documents---episerver/application-guide-hp-series-2602-en-lowres.pdf">Metso. Wear parts application guide – Nordberg HP series cone crusher. 2602 EN, pp. 5, 10</a> (访问于 2026-12-18)</li>
+<li><a href="https://www.metso.com/insights/blog/aggregates/selecting-cone-crusher-chamber/?r=3">Antti-Pekka Otava &amp; Jukka Salovaara (2020, rev. 2022). Selecting crushing chambers for cone crusher. Metso</a></li>
+<li><a href="https://www.rockprocessing.sandvik/en/the-knowledge-hub/crushing-chambers/the-importance-of-the-right-mantle-and-concave/">Sandvik Rock Processing. The importance of the right mantle and concave</a> (访问于 2026-12-18)</li>
+</ol>
+<p class="disclaimer">XCT Mining 是独立售后替换件供应商。品牌与型号仅用于说明适配性，商标归各权利人所有，不代表原厂、授权或关联关系。</p>
+</article>
+</section>
+</main>
+<footer class="footer"><a href="/zh#articles">工程指南</a><a href="mailto:leon@xctmining.com">leon@xctmining.com</a></footer>
+</body>
+</html>

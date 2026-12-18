@@ -10,6 +10,8 @@ Quality inspection: https://www.xctmining.com/quality-inspection
 
 XCT Mining is an independent aftermarket supplier of crusher wear parts and spare parts. Main products include cone crusher mantles, bowl liners and concaves; bronze eccentric bushings and socket liners; lock nuts and torch rings; counterweights; hydraulic safety couplings; jaw plates and cheek plates; VSI rotor tips; grizzly bars, pan liners and feeder wear plates; and custom parts made from confirmed drawings or samples. Used-part photos can start identification. A model match alone does not confirm fit.
 
+Engineering guide on cone liner wear, P80 and product size distribution: https://www.xctmining.com/cone-crusher-liner-wear-product-psd-curve-guide
+
 For an RFQ, buyers should provide the crusher or feeder model, part name, reference number, drawing or photos, dimensions, hole layout, material, quantity, destination and required delivery date. For bronze bushings, include bore and outer diameter measurements and any oil temperature, pressure or debris evidence. Contact leon@xctmining.com or WhatsApp +86 13013110975.
 
 Metso, Nordberg, Sandvik, Barmac, Terex, Cedarapids, Symons and similar names identify compatible replacement applications only. XCT Mining is not presented as an OEM, authorized dealer, official distributor or affiliate of those brands.
