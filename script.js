@@ -6,6 +6,13 @@ const partSearch = document.querySelector("#part-search");
 const finderResults = Array.from(document.querySelectorAll(".finder-result"));
 const inquiryLink = document.querySelector("#inquire-search");
 
+// Keep the 3D demos usable when the site is opened directly from disk.
+if (location.protocol === "file:") {
+  for (const link of document.querySelectorAll('a[href$="-coupling-showcase"]')) {
+    link.setAttribute("href", link.getAttribute("href") + ".html");
+  }
+}
+
 const menuButton = document.querySelector(".menu-toggle");
 if (menuButton) {
   const nav = document.getElementById(menuButton.getAttribute("aria-controls"));

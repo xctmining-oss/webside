@@ -3,6 +3,16 @@
  */
 (() => {
   "use strict";
+  // On disk, clean site paths need their HTML filenames. Preserve local anchors.
+  if (location.protocol === "file:") {
+    for (const link of document.querySelectorAll("a[href]")) {
+      const [name, hash = ""] = link.getAttribute("href").split("#");
+      if (name !== "/" && !/^[a-z0-9-]+$/.test(name)) continue;
+      const file = name === "/" ? "index" : name;
+      link.setAttribute("href", file + ".html" + (hash ? "#" + hash : ""));
+    }
+  }
+
   const PI = Math.PI, TAU = PI * 2;
   const {sin, cos, hypot} = Math;
   const polar = (r, y, a) => [r*sin(a), y, r*cos(a)];
