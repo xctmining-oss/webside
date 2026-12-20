@@ -39,7 +39,7 @@ Canonical website: [https://www.xctmining.com/](https://www.xctmining.com/)
 - [HP500 cone crusher parts](https://www.xctmining.com/hp500-cone-crusher-parts) Match the Coarse cavity designation to the machine serial number and list each liner with its own reference and drawing revision.
 - [CH440 cone crusher parts](https://www.xctmining.com/ch440-cone-crusher-parts) — [CH440 liner identification](https://www.xctmining.com/ch440-cone-crusher-parts#ch440-liner-check) covers the former H4800 designation. EF can refer to either a mantle or a concave. Specify the liner position and reference for each part. Photos can start a fit check.
 - [C125 jaw crusher parts](https://www.xctmining.com/c125-jaw-crusher-parts)
-- [Crusher parts by reference number](https://www.xctmining.com/crusher-parts-by-reference-number)
+- [Crusher parts by reference number](https://www.xctmining.com/crusher-parts-by-reference-number) If the casting mark differs from the part number on an order, label each source and include a photo. List each liner position and quantity separately.
 
 ## Technical and procurement guides
 
