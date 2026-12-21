@@ -22,10 +22,10 @@ Canonical website: [https://www.xctmining.com/](https://www.xctmining.com/)
 
 - [Cone crusher liners](https://www.xctmining.com/en-cone-crusher-liners): Mantles, bowl liners and concaves in Mn13, Mn18 and Mn22 manganese steel.
 - [Crusher bronze bushings](https://www.xctmining.com/en-bronze-bushings): Eccentric bushings, socket liners, frame bushings, countershaft bushings and sleeves.
-- [Crusher lock nuts and mechanical spares](https://www.xctmining.com/en-lock-nuts): Lock nuts, mantle nuts, torch rings, feed cones and retaining hardware.
+- [Crusher lock nuts and mechanical spares](https://www.xctmining.com/en-lock-nuts): Lock nuts, mantle nuts, torch rings, feed cones and retaining hardware. Check the thread size, pitch, direction and quantity for each item.
 - [Cone crusher counterweights](https://www.xctmining.com/en-counterweights): Replacement cast steel counterweights for GP and HP series cone crushers. Match the drawing revision, finished part weight, mounting face and bolt pattern. Keep crated shipping weight separate.
-- [Hydraulic safety couplings](https://www.xctmining.com/en-hydraulic-safety-couplings): Crusher protection and hydraulic connection components.
-- [Jaw crusher and VSI parts](https://www.xctmining.com/en-jaw-vsi-parts): Jaw plates, cheek plates, wedges, VSI rotor tips and Barmac-style rotor parts.
+- [Hydraulic safety couplings](https://www.xctmining.com/en-hydraulic-safety-couplings): Crusher protection and hydraulic connection components. Provide the model, nameplate photo, specified pressure with units and connection details.
+- [Jaw crusher and VSI parts](https://www.xctmining.com/en-jaw-vsi-parts): Jaw plates, cheek plates, wedges, VSI rotor tips and Barmac-style rotor parts. Identify the fixed or moving jaw and tooth profile, or give the VSI rotor model and tip position.
 
 ## Crusher series and model compatibility
 
