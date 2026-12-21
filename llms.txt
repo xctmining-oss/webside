@@ -31,10 +31,10 @@ Canonical website: [https://www.xctmining.com/](https://www.xctmining.com/)
 
 [Find parts by model or name](https://www.xctmining.com/#models). The catalog links to product families. Check a specific reference against the model, revision, dimensions and photos before ordering. [Prepare an inquiry](https://www.xctmining.com/#quote) and attach drawings in email or WhatsApp.
 
-- [Metso HP series replacement parts](https://www.xctmining.com/metso-hp-series-crusher-parts)
-- [Metso GP series replacement parts](https://www.xctmining.com/metso-gp-series-crusher-parts)
-- [Sandvik CH series replacement parts](https://www.xctmining.com/sandvik-ch-series-crusher-parts)
-- [Sandvik CS series replacement parts](https://www.xctmining.com/sandvik-cs-series-crusher-parts)
+- [Metso HP series replacement parts](https://www.xctmining.com/metso-hp-series-crusher-parts) For HP300 Fine, confirm Standard or Short Head. List the mating liner and changeout hardware separately.
+- [Metso GP series replacement parts](https://www.xctmining.com/metso-gp-series-crusher-parts) Specify a bare casting, machined counterweight or assembly, with net weight and mounting details.
+- [Sandvik CH series replacement parts](https://www.xctmining.com/sandvik-ch-series-crusher-parts) Check H4800 or CH440 markings and distinguish the concave code from the mantle reference.
+- [Sandvik CS series replacement parts](https://www.xctmining.com/sandvik-cs-series-crusher-parts) Keep the CS prefix, verify the chamber and give the mating thread details for lock nuts.
 - [HP300 cone crusher parts](https://www.xctmining.com/hp300-cone-crusher-parts) Identify Standard Fine or Short Head Fine and label the mantle and bowl liner photos separately.
 - [HP500 cone crusher parts](https://www.xctmining.com/hp500-cone-crusher-parts) Match the Coarse cavity designation to the machine serial number and list each liner with its own reference and drawing revision.
 - [CH440 cone crusher parts](https://www.xctmining.com/ch440-cone-crusher-parts) — [CH440 liner identification](https://www.xctmining.com/ch440-cone-crusher-parts#ch440-liner-check) covers the former H4800 designation. EF can refer to either a mantle or a concave. Specify the liner position and reference for each part. Photos can start a fit check.
