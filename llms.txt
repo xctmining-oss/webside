@@ -9,7 +9,7 @@ Canonical website: [https://www.xctmining.com/](https://www.xctmining.com/)
 ## Company and trust
 
 - [Company profile](https://www.xctmining.com/company-profile): Legal company name, establishment date, location, reported plant area, certifications, production scope and supplier-review information.
-- [Quality inspection](https://www.xctmining.com/quality-inspection): Material, dimensional, machining, fit-up, packing and pre-shipment inspection expectations.
+- [Quality inspection](https://www.xctmining.com/quality-inspection): Inspection report checklist for liners, bushings, hydraulic safety couplings, counterweights, lock nuts and jaw plates, with measurement records and pre-shipment documents.
 - [Privacy policy](https://www.xctmining.com/privacy-policy): How contact details, RFQ data, drawings and photos are handled.
 - Legal name: Ma'anshan Xct Mining Engineering Machinery Technology Co., Ltd.
 - Brand: XCT Mining.
